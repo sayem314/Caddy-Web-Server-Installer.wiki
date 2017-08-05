@@ -6,4 +6,7 @@ This will download `caddy` file to /usr/local/bin/caddy
 
 Now you can install Caddy web server by running command `caddy install`
 
-To download Caddy with plugins run `caddy install pluginname` Example: `caddy install http.cache,http.filemanager,http.ipfilter,http.ratelimit`
+##### Install with Plugins
+To download Caddy with plugins run `caddy install pluginname`
+
+Example: `caddy install http.cache,http.filemanager,http.ipfilter,http.ratelimit`
