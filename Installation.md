@@ -1,8 +1,14 @@
-Installation is super easy. Run below command first.
+### Step 1
+
+Installation is super easy. Run below command first. We only support Linux based OS now. Debian is recommended for production usage with Caddy.
 
 `wget https://git.io/vra5C -O - -o /dev/null|bash`
 
-This will download `caddy` file to /usr/local/bin/caddy for system-wide usage.
+This will download `caddy` file to `/usr/local/bin/caddy` for system-wide usage.
+
+You should checkout (watch and star) this repo for getting notified about future updates. It is recommended to run above command once in a while to update the script.
+
+### Step 2
 
 Now you can install Caddy web server by running command `caddy install`
 
