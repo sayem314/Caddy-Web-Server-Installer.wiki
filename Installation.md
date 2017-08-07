@@ -15,6 +15,9 @@ Now you can install Caddy web server by running command `caddy install`
 _This script detect your system automatically either 32bit or 64bit._
 
 ##### Install with Plugins
+
 To download Caddy with plugins run `caddy install pluginname`
+
+_Plugin download system is available with v5.4 or later_
 
 Example: `caddy install http.cache,http.filemanager,http.ipfilter,http.ratelimit`
