@@ -1,4 +1,4 @@
-#### Updating main script
+#### Updating MAIN script
 
 To update the script `(usr/local/bin/caddy)` itself run this command:
 
@@ -15,3 +15,7 @@ _Watch and star this repo to get notified about updates._
 To update Caddy with plugins run `caddy install pluginname`
 
 Example: `caddy install http.cache,http.filemanager,http.ipfilter,http.ratelimit`
+
+
+
+>_From version 5.5 this script check for caddy updates every 3 days when you execute command `caddy` however this does not include script update checking so you should manually check for update once in a while!_
