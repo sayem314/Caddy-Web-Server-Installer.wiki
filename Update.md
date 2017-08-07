@@ -1,4 +1,6 @@
-To update the script itself run this command:
+#### Updating main script
+
+To update the script `(usr/local/bin/caddy)` itself run this command:
 
 `wget https://git.io/vra5C -O - -o /dev/null|bash`
 
@@ -10,4 +12,6 @@ _Watch and star this repo to get notified about updates._
 
 #### Updating with plugins:
 
-`caddy update http.cache,http.filemanager,http.ipfilter,http.ratelimit`
+To update Caddy with plugins run `caddy install pluginname`
+
+Example: `caddy install http.cache,http.filemanager,http.ipfilter,http.ratelimit`
