@@ -29,3 +29,7 @@ Command to download Caddy  web server without caddyfile and startup services. Ho
 `caddy install-naked`
 
 Your default Caddyserver directory is on /opt/caddyserver
+
+##### with Plugins
+
+`caddy install-naked yourplugins.name`
