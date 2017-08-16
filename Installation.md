@@ -21,3 +21,11 @@ To download Caddy with plugins run `caddy install pluginname`
 _Plugin download system is available with v5.4 or later_
 
 Example: `caddy install http.cache,http.filemanager,http.ipfilter,http.ratelimit`
+
+### Naked Install
+
+Command to download Caddy  web server without caddyfile and startup services. However user (caddy) will be created.
+
+`caddy install-naked`
+
+Your default Caddyserver directory is on /opt/caddyserver
