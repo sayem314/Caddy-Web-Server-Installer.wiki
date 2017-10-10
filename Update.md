@@ -12,9 +12,11 @@ _Watch and star this repo to get notified about updates._
 
 #### Updating with plugins:
 
-To update Caddy with plugins run `caddy install pluginname`
+To update Caddy with plugins run `caddy update pluginname`
 
-Example: `caddy install http.cache,http.filemanager,http.ipfilter,http.ratelimit`
+Example: `caddy update http.cache,http.filemanager,http.ipfilter,http.ratelimit`
+
+![](https://i.imgur.com/9MFazgc.png)
 
 
 
